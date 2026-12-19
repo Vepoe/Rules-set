@@ -1,1 +1,1 @@
-# quantumultx-filter-remote
+filter-remote
