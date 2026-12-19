@@ -1,0 +1,6 @@
+payload:
+  # 屏蔽高风险/广告/遥测端点
+  - DOMAIN-SUFFIX,play.google.com
+  - DOMAIN-SUFFIX,play.googleapis.com
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,googleadservices.com
