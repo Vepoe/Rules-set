@@ -1,0 +1,7 @@
+payload:
+  # 泄漏测试站点
+  - DOMAIN-SUFFIX,ipqualityscore.com
+  - DOMAIN-SUFFIX,browserleaks.com
+  - DOMAIN-SUFFIX,ipleak.net
+  - DOMAIN-SUFFIX,whoer.net
+  - DOMAIN-SUFFIX,scamalytics.com
