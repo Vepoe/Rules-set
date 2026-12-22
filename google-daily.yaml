@@ -1,0 +1,13 @@
+payload:
+  # Google Cloud 控制台与 Cloud Shell
+  - DOMAIN-SUFFIX,play.google.com,
+  - DOMAIN-SUFFIX,play.googleapis.com,
+  - DOMAIN-SUFFIX,play-fe.googleapis.com,
+  - DOMAIN-SUFFIX,play-lh.googleusercontent.com,
+  - DOMAIN-SUFFIX,android.clients.google.com,
+  - RULE-SET,google-reject,REJECT
+  - DOMAIN,console.cloud.google.com
+  - DOMAIN,reauth.cloud.google.com
+  - DOMAIN,ssh.cloud.google.com
+  - DOMAIN,shell.cloud.google.com
+  - DOMAIN-SUFFIX,cloudshell.dev
