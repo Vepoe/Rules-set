@@ -1,0 +1,12 @@
+payload:
+  # C站代理域名
+  - DOMAIN-SUFFIX,aitag.top
+  - DOMAIN-SUFFIX,civitai.red
+
+  # Steam 商店 / 社区 / 静态资源（保持同出口，不被 SteamCN/GEOIP 抢成直连）
+  - DOMAIN-SUFFIX,steampowered.com
+  - DOMAIN-SUFFIX,steamstatic.com
+  - DOMAIN-SUFFIX,steamcommunity.com
+  - DOMAIN-SUFFIX,steam-chat.com
+  # 指定 IP
+  - IP-CIDR,17.253.4.125/32,no-resolve
