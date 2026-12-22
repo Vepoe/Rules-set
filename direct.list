@@ -1,0 +1,60 @@
+payload:
+  # 自建节点与中转服务器直连
+  - IP-CIDR,3.19.73.46/32,no-resolve
+  - IP-CIDR,35.197.102.38/32,no-resolve
+  - IP-CIDR,34.96.241.15/32,no-resolve
+
+  # AWS 中国区直连
+  - DOMAIN-SUFFIX,amazonaws.cn
+  - DOMAIN-SUFFIX,amazon.cn
+
+  # Oracle Cloud 直连
+  - DOMAIN-SUFFIX,oracle.com
+  - DOMAIN-SUFFIX,oraclecloud.com
+  - DOMAIN-SUFFIX,oracleimg.com
+  - DOMAIN-SUFFIX,oracleinfinity.io
+  - DOMAIN-SUFFIX,oracle.net
+
+  # Tailscale / LocalMCP Funnel 直连
+  - DOMAIN-SUFFIX,ts.net
+  - DOMAIN-SUFFIX,tailscale.com
+  - DOMAIN-SUFFIX,tailscale.io
+  - IP-CIDR,100.64.0.0/10,no-resolve
+
+  # WorkBuddy / 腾讯系直连
+  - DOMAIN-SUFFIX,workbuddy.cn
+  - DOMAIN-SUFFIX,workbuddy.com.cn
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,myqcloud.com
+  - DOMAIN-SUFFIX,qcloud.com
+  - DOMAIN-SUFFIX,tencent.com
+  - DOMAIN-SUFFIX,tencentcloud.com
+  - DOMAIN-SUFFIX,tencentcloudapi.com
+  - DOMAIN-SUFFIX,gtimg.com
+  - DOMAIN-SUFFIX,qq.com
+
+  # C站主域直连
+  - DOMAIN-SUFFIX,civitai.com
+
+  # 网易系与梦幻西游直连
+  - DOMAIN-SUFFIX,163.com
+  - DOMAIN-SUFFIX,126.com
+  - DOMAIN-SUFFIX,127.com
+  - DOMAIN-SUFFIX,166.com
+  - DOMAIN-SUFFIX,188.net
+  - DOMAIN-SUFFIX,netease.com
+  - DOMAIN-SUFFIX,nease.net
+  - DOMAIN-SUFFIX,yeah.net
+  - DOMAIN-SUFFIX,ymail.com
+  - DOMAIN-SUFFIX,easebar.com
+  - DOMAIN-SUFFIX,xyq.163.com
+  - DOMAIN-SUFFIX,xyq.cbg.163.com
+  - DOMAIN-SUFFIX,xyq.netease.com
+  - DOMAIN-SUFFIX,my.163.com
+  - DOMAIN-SUFFIX,game.163.com
+  - DOMAIN-KEYWORD,netease
+
+  # Steam 下载 CDN 直连（国区满速，不耗代理流量）
+  - DOMAIN-SUFFIX,steamcontent.com
+  - DOMAIN-SUFFIX,steamcontent.tm
+  - DOMAIN-SUFFIX,steamserver.net
