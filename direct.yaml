@@ -1,9 +1,4 @@
 payload:
-  # 自建节点与中转服务器直连
-  - IP-CIDR,3.19.73.46/32,no-resolve
-  - IP-CIDR,35.197.102.38/32,no-resolve
-  - IP-CIDR,34.96.241.15/32,no-resolve
-
   # AWS 中国区直连
   - DOMAIN-SUFFIX,amazonaws.cn
   - DOMAIN-SUFFIX,amazon.cn
