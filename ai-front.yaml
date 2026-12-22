@@ -5,9 +5,22 @@ payload:
   - DOMAIN-SUFFIX,play-fe.googleapis.com
   - DOMAIN-SUFFIX,play-lh.googleusercontent.com
   - DOMAIN-SUFFIX,android.clients.google.com
+
   # Google Cloud 控制台与 Cloud Shell
   - DOMAIN,console.cloud.google.com
   - DOMAIN,reauth.cloud.google.com
   - DOMAIN,ssh.cloud.google.com
   - DOMAIN,shell.cloud.google.com
   - DOMAIN-SUFFIX,cloudshell.dev
+
+  # AWS 美区控制台与 CloudFront
+  - DOMAIN-SUFFIX,console.aws.amazon.com
+  - DOMAIN-SUFFIX,signin.aws.amazon.com
+  - DOMAIN-SUFFIX,aws.amazon.com
+  - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,cloudfront.net
+
+  # VPS 库存监控与 jsDelivr 加速
+  - DOMAIN-SUFFIX,hostmonit.com
+  - DOMAIN-SUFFIX,vpsium.com
+  - DOMAIN-SUFFIX,cdn.jsdelivr.net
