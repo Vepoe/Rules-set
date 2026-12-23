@@ -24,3 +24,5 @@ payload:
   - DOMAIN-SUFFIX,hostmonit.com
   - DOMAIN-SUFFIX,vpsium.com
   - DOMAIN-SUFFIX,cdn.jsdelivr.net
+  - DOMAIN-SUFFIX,facebook.com,🤖 AI前置
+  - DOMAIN-SUFFIX,instagram.com,🤖 AI前置
