@@ -56,4 +56,4 @@ payload:
   # === Muse / Meta AI（分享页与全站 CDN，只读省流量） ===
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,fbcdn.net
-  - DOMAIN-SUFFIX,fastly-edge.com
+  - DOMAIN-SUFFIX,cdninstagram.com
