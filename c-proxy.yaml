@@ -35,3 +35,6 @@ payload:
   - DOMAIN-SUFFIX,hostmonit.com
   - DOMAIN-SUFFIX,vpsium.com
   - DOMAIN-SUFFIX,cdn.jsdelivr.net
+
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,instagram.com
