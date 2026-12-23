@@ -53,6 +53,20 @@ payload:
   - DOMAIN-SUFFIX,colaboratory.googleapis.com
   - DOMAIN-KEYWORD,aiplatform
 
+    # Google Play
+  - DOMAIN-SUFFIX,play.google.com
+  - DOMAIN-SUFFIX,play.googleapis.com
+  - DOMAIN-SUFFIX,play-fe.googleapis.com
+  - DOMAIN-SUFFIX,play-lh.googleusercontent.com
+  - DOMAIN-SUFFIX,android.clients.google.com
+
+  # Google Cloud 控制台与 Cloud Shell
+  - DOMAIN,console.cloud.google.com
+  - DOMAIN,reauth.cloud.google.com
+  - DOMAIN,ssh.cloud.google.com
+  - DOMAIN,shell.cloud.google.com
+  - DOMAIN-SUFFIX,cloudshell.dev
+
   # === Muse / Meta AI（分享页与全站 CDN，只读省流量） ===
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,fbcdn.net
