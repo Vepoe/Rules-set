@@ -107,13 +107,21 @@ payload:
   - DOMAIN-SUFFIX,www.google.com
   - DOMAIN-SUFFIX,googleapis.com
 
-  # === Muse (Meta AI) 与登录验证 ===
+  # === Muse (Meta AI) 与统一登录 / 地区校验 ===
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,museai.com
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN,auth.meta.com
+  - DOMAIN,accountscenter.meta.com
   - DOMAIN,accountscenter.facebook.com
+  - DOMAIN,accountscenter.instagram.com
   - DOMAIN,www.facebook.com
-  - DOMAIN,connect.facebook.net
   - DOMAIN,m.facebook.com
   - DOMAIN,web.facebook.com
+  - DOMAIN,graph.facebook.com
+  - DOMAIN,connect.facebook.net
+  - DOMAIN,www.instagram.com
+  - DOMAIN,i.instagram.com
+  - DOMAIN,graph.instagram.com
+  - DOMAIN-SUFFIX,fbsbx.com
