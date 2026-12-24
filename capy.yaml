@@ -4,3 +4,6 @@ payload:
   - DOMAIN-SUFFIX,scrapybara.com
   - DOMAIN-SUFFIX,capy.dev
   - DOMAIN-SUFFIX,capy.sh
+  - DOMAIN-SUFFIX,clerk.com
+  - DOMAIN-SUFFIX,clerk.accounts.dev
+  - DOMAIN-SUFFIX,stripe.com
