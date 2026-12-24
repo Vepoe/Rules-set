@@ -1,0 +1,32 @@
+payload:
+  # Apple 核心域（已覆盖官网/礼品卡结算、Apple ID 登录、App Store/iTunes 内购）
+  - DOMAIN-SUFFIX,apple.com
+  - DOMAIN-SUFFIX,apple.com.cn
+  - DOMAIN-SUFFIX,apple.co
+  - DOMAIN-SUFFIX,apple.news
+  - DOMAIN-SUFFIX,edge.apple
+  - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,icloud.com.cn
+  - DOMAIN-SUFFIX,icloud-content.com
+  - DOMAIN-SUFFIX,apple-cloudkit.com
+  - DOMAIN-SUFFIX,apple-dns.net
+  - DOMAIN-SUFFIX,apple-mapkit.com
+  - DOMAIN-SUFFIX,aaplimg.com
+  - DOMAIN-SUFFIX,cdn-apple.com
+  - DOMAIN-SUFFIX,mzstatic.com
+  - DOMAIN-SUFFIX,itunes.com
+  - DOMAIN-SUFFIX,appstore.com
+  - DOMAIN-SUFFIX,me.com
+  - DOMAIN,apple.comscoreresearch.com
+
+  # 官网结账 / 内购 / 支持页面常用的 Akamai CDN 域名与设备认证（精确限定避免误伤）
+  - DOMAIN-KEYWORD,apple.com.edgekey.net
+  - DOMAIN-KEYWORD,apple.com.akadns.net
+  - DOMAIN-KEYWORD,icloud.com.akadns.net
+  - DOMAIN-KEYWORD,apple-support.akadns.net
+  - DOMAIN-KEYWORD,smp-device
+
+  # Apple 官方 IP 段（你旁路由当前 ipv6: false，省略 IPv6）
+  - IP-CIDR,17.0.0.0/8,no-resolve
+  - IP-CIDR,139.178.128.0/18,no-resolve
+  - IP-CIDR,144.178.0.0/19,no-resolve
