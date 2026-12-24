@@ -1,0 +1,6 @@
+payload:
+  # Capy 核心域 & 母公司
+  - DOMAIN-SUFFIX,capy.ai
+  - DOMAIN-SUFFIX,scrapybara.com
+  - DOMAIN-SUFFIX,capy.dev
+  - DOMAIN-SUFFIX,capy.sh
