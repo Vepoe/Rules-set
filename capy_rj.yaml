@@ -1,3 +1,4 @@
+payload:
   # 遥测 / 访客识别 / 指标上报
   - DOMAIN-SUFFIX,rb2b.com
   - DOMAIN-SUFFIX,promptwatch.com
